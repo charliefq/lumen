@@ -1,0 +1,27 @@
+{
+  "scope": "Public service status in a signed-out browser. Read-only navigation; source timestamps may differ from the capture date.",
+  "captures": [
+    {
+      "file": "status-desktop-2026-12-07.png",
+      "url": "https://www.lumendeskapp.com/status",
+      "capturedOn": "2026-12-07",
+      "viewportCssPixels": {
+        "width": 1280,
+        "height": 800
+      },
+      "bytes": 181117,
+      "sha256": "f3671f0b3c5c6ff9e3b62871028bfa990d5f91e73d3e91985feb4bde389dcdee"
+    },
+    {
+      "file": "status-mobile-2026-12-07.png",
+      "url": "https://www.lumendeskapp.com/status",
+      "capturedOn": "2026-12-07",
+      "viewportCssPixels": {
+        "width": 390,
+        "height": 844
+      },
+      "bytes": 133716,
+      "sha256": "9e52c7361b8374b40f396fa57bf7f732690a0d860d8407fac967f476b874c4b9"
+    }
+  ]
+}

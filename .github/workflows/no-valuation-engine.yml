@@ -1,0 +1,21 @@
+name: No valuation engine
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  no-valuation-engine:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reject tracked valuation engine paths
+        shell: bash
+        run: |
+          blocked="$(git ls-files -- ':(glob)src/lib/valuation/**' ':(glob)src/lib/engines/**')"
+          if [[ -n "$blocked" ]]; then
+            printf 'Blocked tracked paths:\n%s\n' "$blocked" >&2
+            exit 1
+          fi
+          printf 'No tracked valuation engine paths.\n'

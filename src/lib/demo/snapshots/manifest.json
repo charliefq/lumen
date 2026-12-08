@@ -1,0 +1,10 @@
+{
+  "frozenAt": "2026-11-09T22:21:56.565325+00:00",
+  "source": "Installed charlie-data read CLI; original envelopes preserved; no credentials",
+  "files": {
+    "NVDA.json": "e3da3d7b7ca40518c868a1d23f77197576d6b7a87429679e4ad835238fee9a1f",
+    "MSFT.json": "4b6112ed089f951e2cd43caef82bb2d468336f48697c71ba5b1ee1f42c71fefd",
+    "CRM.json": "fc90d8dd92704812fb61103c002470cd47a11022b707a4685040184d35759d9a",
+    "RIVN.json": "c210049f3f4f3d777b465c5fe10fac10512cecb97dba1dd6584a4258b035d25b"
+  }
+}
