@@ -27,11 +27,12 @@ flowchart LR
 
 ## Screenshots
 
-The live public service-status page shows source availability and capture times on desktop and mobile.
+The offline demo shows Microsoft's (MSFT) historical snapshot. The Company view labels the delayed quote, explains missing financial fields, and shows valuation as N/A.
 
-![Lumen public service status on desktop](docs/screenshots/status-desktop-2026-12-07.png)
+![Microsoft (MSFT) offline demo Company view on desktop, with financial fields and valuation N/A](docs/screenshots/demo-msft-desktop-2026-12-08.png)
 
-<img src="docs/screenshots/status-mobile-2026-12-07.png" alt="Lumen public service status on mobile" width="390">
+<img src="docs/screenshots/demo-msft-mobile-2026-12-08.png" alt="Microsoft (MSFT) offline demo Company view on mobile, with company selection and the delayed quote" width="390">
+<img src="docs/screenshots/demo-msft-mobile-details-2026-12-08.png" alt="Microsoft (MSFT) offline demo Company view on mobile, with financial fields and valuation N/A" width="390">
 
 [Capture provenance](docs/screenshots/provenance.json)
 

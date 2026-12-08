@@ -1,27 +1,41 @@
 {
-  "scope": "Public service status in a signed-out browser. Read-only navigation; source timestamps may differ from the capture date.",
+  "scope": "Signed-out local offline demo, Company view, with Microsoft (MSFT) selected. Dates shown in the demo are from the historical snapshot.",
   "captures": [
     {
-      "file": "status-desktop-2026-12-07.png",
-      "url": "https://www.lumendeskapp.com/status",
-      "capturedOn": "2026-12-07",
+      "file": "demo-msft-desktop-2026-12-08.png",
+      "url": "http://127.0.0.1:43217/demo",
+      "capturedOn": "2026-12-08",
       "viewportCssPixels": {
         "width": 1280,
         "height": 800
       },
-      "bytes": 181117,
-      "sha256": "f3671f0b3c5c6ff9e3b62871028bfa990d5f91e73d3e91985feb4bde389dcdee"
+      "scrollYCssPixels": 100,
+      "bytes": 234053,
+      "sha256": "e13940e23410a36ca84c1066ac52f1f1d3315a2949752e77f624813d62ff754d"
     },
     {
-      "file": "status-mobile-2026-12-07.png",
-      "url": "https://www.lumendeskapp.com/status",
-      "capturedOn": "2026-12-07",
+      "file": "demo-msft-mobile-2026-12-08.png",
+      "url": "http://127.0.0.1:43217/demo",
+      "capturedOn": "2026-12-08",
       "viewportCssPixels": {
         "width": 390,
         "height": 844
       },
-      "bytes": 133716,
-      "sha256": "9e52c7361b8374b40f396fa57bf7f732690a0d860d8407fac967f476b874c4b9"
+      "scrollYCssPixels": 0,
+      "bytes": 153294,
+      "sha256": "bec9176975ea85608bc79100f9b2b1364148a6fe07a607dcf2bc9619b6b03baf"
+    },
+    {
+      "file": "demo-msft-mobile-details-2026-12-08.png",
+      "url": "http://127.0.0.1:43217/demo",
+      "capturedOn": "2026-12-08",
+      "viewportCssPixels": {
+        "width": 390,
+        "height": 844
+      },
+      "scrollYCssPixels": 790,
+      "bytes": 166436,
+      "sha256": "e25cd1c442581270ca24ca557f4fd1486cdc8459912a875697275e45999e3fa5"
     }
   ]
 }
