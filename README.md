@@ -27,13 +27,14 @@ flowchart LR
 
 ## Screenshots
 
-The live public service-status page shows source availability and capture times on desktop and mobile.
+The offline demo shows the Microsoft (MSFT) Company view. SEC EDGAR reports revenue of 331,839,000,000 USD for the annual period ended 2026-06-30. The quote remains a dated snapshot, and valuation displays as N/A.
 
-![Lumen public service status on desktop](docs/screenshots/status-desktop-2026-12-07.png)
+![Microsoft (MSFT) offline Company view on desktop, showing SEC revenue and valuation N/A](docs/screenshots/demo-msft-sec-desktop-2026-12-08.png)
 
-<img src="docs/screenshots/status-mobile-2026-12-07.png" alt="Lumen public service status on mobile" width="390">
+<img src="docs/screenshots/demo-msft-sec-mobile-2026-12-08.png" alt="Microsoft (MSFT) offline Company view on mobile, with company selection and the delayed quote" width="390">
+<img src="docs/screenshots/demo-msft-sec-mobile-details-2026-12-08.png" alt="Microsoft (MSFT) offline Company view on mobile, showing SEC annual financials and valuation N/A" width="390">
 
-[Capture provenance](docs/screenshots/provenance.json)
+[Earlier service-status capture provenance](docs/screenshots/provenance.json)
 
 ## Architecture
 
