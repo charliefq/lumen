@@ -6,13 +6,12 @@ Lumen is a financial research workspace built by Charlie Chen as an independent 
 
 ## Explore the public demo
 
-- **Company research** — switch between company snapshots and inspect completed-session quotes, reported financials, units, and periods.
+- **Company research** — switch between SEC issuer snapshots and inspect reported annual financials, units, and periods.
 - **Source provenance** — see provider names, capture dates, original source links, and availability notes alongside the data.
 - **Evidence decisions** — see why a fact displays or stays unavailable and what to verify next.
 - **Research notes** — look up facts from the selected snapshot and save a thesis note for the current browser session.
 
-The local showcase runs on dated snapshots without sign-in. Valuation displays as N/A in this edition.
-Provider data is attributed in the Sources tab and remains subject to its original terms.
+The local showcase runs on dated SEC EDGAR snapshots without sign-in. Market close is unavailable because EDGAR does not provide a daily market-close feed. Valuation displays as N/A. The Sources tab links to the original filings. [Data sources and snapshot refresh instructions](docs/data-sources.md)
 
 ## How a research decision works
 
@@ -27,19 +26,20 @@ flowchart LR
 
 ## Screenshots
 
-The live public service-status page shows source availability and capture times on desktop and mobile.
+The Microsoft (MSFT) Company view shows reported revenue of 331,839,000,000 USD for the annual period ended 2026-06-30. It also shows market close as unavailable and valuation as N/A.
 
-![Lumen public service status on desktop](docs/screenshots/status-desktop-2026-12-07.png)
+![Microsoft (MSFT) offline Company view on desktop, showing SEC revenue and valuation N/A](docs/screenshots/demo-msft-sec-desktop-2026-12-09.png)
 
-<img src="docs/screenshots/status-mobile-2026-12-07.png" alt="Lumen public service status on mobile" width="390">
+<img src="docs/screenshots/demo-msft-sec-mobile-2026-12-09.png" alt="Microsoft (MSFT) offline Company view on mobile, with company selection and market-close availability" width="390">
+<img src="docs/screenshots/demo-msft-sec-mobile-details-2026-12-09.png" alt="Microsoft (MSFT) offline Company view on mobile, showing SEC annual financials and valuation N/A" width="390">
 
-[Capture provenance](docs/screenshots/provenance.json)
+[Screenshot provenance](docs/screenshots/provenance.json)
 
 ## Architecture
 
 ```text
-Dated source snapshots
-    → Quote and financial statement projections
+Dated SEC EDGAR snapshots
+    → Issuer, financial statement, and source projections
     → Next.js page and read-only demo API
     → React research workspace
 

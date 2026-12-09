@@ -6,7 +6,7 @@ export function projectQuote(data: DataEnvelope, symbol: string): Quote {
   const provenance = envelopeProvenance(data);
   const quote: Quote = {
     symbol, last: null, prevClose: null, change: null, changePct: null,
-    currency: "N/A", source: "charlie-data", delayed: true, freshness: "delayed", asOf: null,
+    currency: "N/A", source: null, delayed: false, asOf: null,
     dataStatus: data.status, reason: data.reason, provenance,
   };
   if (data.status !== "available" && data.status !== "stale") return quote;
@@ -24,6 +24,7 @@ export function projectQuote(data: DataEnvelope, symbol: string): Quote {
       provenance: { ...provenance, status: "missing", reason: "QUOTE_CURRENCY_OR_SHARE_UNIT_UNSUPPORTED" } };
   }
   return { ...quote, last: row.value, currency: row.currency, metadata,
+    source: "charlie-data", delayed: true, freshness: "delayed",
     asOf: instant(row.observed_at) ?? instant(row.provider_timestamp),
     cacheStatus: data.status === "stale" ? "stale" : undefined,
     cacheAgeMs: data.cache.age_seconds == null ? null : data.cache.age_seconds * 1000,

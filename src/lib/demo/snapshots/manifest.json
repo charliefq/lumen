@@ -1,10 +1,73 @@
 {
-  "frozenAt": "2026-11-09T22:21:56.565325+00:00",
-  "source": "Installed charlie-data read CLI; original envelopes preserved; no credentials",
+  "frozenAt": "2026-12-09T20:14:48.598Z",
+  "source": "SEC EDGAR annual filings and Company Facts",
   "files": {
-    "NVDA.json": "e3da3d7b7ca40518c868a1d23f77197576d6b7a87429679e4ad835238fee9a1f",
-    "MSFT.json": "4b6112ed089f951e2cd43caef82bb2d468336f48697c71ba5b1ee1f42c71fefd",
-    "CRM.json": "fc90d8dd92704812fb61103c002470cd47a11022b707a4685040184d35759d9a",
-    "RIVN.json": "c210049f3f4f3d777b465c5fe10fac10512cecb97dba1dd6584a4258b035d25b"
+    "CRM.json": "09a4f1bb2d0584af75aaea2705b1ef63962d37f835bb9fd2f0200c2cc2a8375b",
+    "MSFT.json": "3b313775bc6ad8936b12e045dc457dafde891a4c32cba812fff429a834a5c065",
+    "NVDA.json": "53812ae7a18477926564ebd10700d5e17209443a77b0c30c4a8f4392cf05f9c0",
+    "RIVN.json": "10c1c4021bc4e47ba4fb8420e761b013803f369ca7da7913f5b0b066651c0726"
+  },
+  "identity": {
+    "source": "SEC EDGAR annual filing cover pages and filing indexes",
+    "captures": {
+      "CRM": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/crm-20260131.htm",
+        "cik": "0001108524",
+        "accession": "0001108524-26-000060",
+        "filed": "2026-03-02",
+        "verifiedAt": "2026-12-09T20:14:48.598Z"
+      },
+      "MSFT": {
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+        "cik": "0000789019",
+        "accession": "0001193125-26-323660",
+        "filed": "2026-07-29",
+        "verifiedAt": "2026-12-09T20:14:48.598Z"
+      },
+      "NVDA": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+        "cik": "0001045810",
+        "accession": "0001045810-26-000021",
+        "filed": "2026-02-25",
+        "verifiedAt": "2026-12-09T20:14:48.598Z"
+      },
+      "RIVN": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1874178/000187417826000008/rivn-20251231.htm",
+        "cik": "0001874178",
+        "accession": "0001874178-26-000008",
+        "filed": "2026-02-12",
+        "verifiedAt": "2026-12-09T20:14:48.598Z"
+      }
+    }
+  },
+  "quote": {
+    "status": "unavailable",
+    "reason": "SEC EDGAR does not provide a daily market-close feed."
+  },
+  "financials": {
+    "source": "SEC EDGAR Company Facts",
+    "access": "User-Agent supplied via SEC_USER_AGENT (project contact)",
+    "captures": {
+      "CRM": {
+        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001108524.json",
+        "fetchedAt": "2026-12-09T02:13:27.723Z",
+        "sha256": "b3dcfe9190ea38765fe8752e5cf2a9727b1ee31e9586595521f09dde5fcc29e4"
+      },
+      "MSFT": {
+        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+        "fetchedAt": "2026-12-09T02:13:10.855Z",
+        "sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea"
+      },
+      "NVDA": {
+        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+        "fetchedAt": "2026-12-09T02:13:28.463Z",
+        "sha256": "19ef503a5770f5660964b3c3aea6937579d9b359da344afe6a9adf59c63d26ff"
+      },
+      "RIVN": {
+        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001874178.json",
+        "fetchedAt": "2026-12-09T02:13:29.415Z",
+        "sha256": "5962418a91ce908880fd167458b792df43e96ba0fa2782832734a0ae93574c57"
+      }
+    }
   }
 }
