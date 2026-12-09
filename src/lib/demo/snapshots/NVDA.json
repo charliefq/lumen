@@ -2,71 +2,47 @@
   "identity": {
     "contract_version": "1.0.0",
     "operation": "identity",
-    "status": "rate_limited",
-    "reason": "LOCAL_RATE_BUDGET_EXHAUSTED_MASSIVE",
-    "rows": [],
-    "provider": null,
-    "retrieved_at": null,
-    "served_at": "2026-11-09T22:19:35.524647+00:00",
-    "cache": {
-      "state": "miss",
-      "age_seconds": null
-    },
-    "valuation_ready": false,
-    "live_trading": false,
-    "limitations": []
-  },
-  "quote": {
-    "contract_version": "1.0.0",
-    "operation": "quote",
     "status": "available",
     "reason": null,
     "rows": [
       {
-        "security_id": "US:NVDA",
-        "entity_id": "N/A",
-        "exchange": null,
-        "currency": "USD",
-        "unit": "USD/share",
-        "ads_ratio": null,
-        "period_end": "2026-11-06",
-        "fiscal_year": null,
-        "basis": "split_adjusted",
-        "observed_at": null,
-        "published_at": null,
-        "retrieved_at": "2026-11-09T22:05:00.686152+00:00",
-        "source_url": "https://api.massive.com/v2/aggs/ticker/NVDA/prev",
-        "share_basis": null,
-        "session": "completed_session",
-        "entitlement": "unverified",
         "ticker": "NVDA",
-        "metric": "close",
-        "value": 186.64,
-        "market_date": "2026-11-06",
-        "provider_timestamp": "2026-11-06T16:00:00-05:00",
-        "price_status": "confirmed_close",
-        "adjusted": true,
-        "freshness": "latest_expected_session_not_independently_certified",
-        "period_type": "daily",
-        "timestamp_basis": "bar_start",
-        "adjustment": "split_adjusted",
-        "valuation_ready": false
+        "name": "NVIDIA Corporation",
+        "entity_id": "0001045810",
+        "entity_id_scheme": "sec_cik",
+        "exchange": "The Nasdaq Global Select Market",
+        "form": "10-K",
+        "accession": "0001045810-26-000021",
+        "filing_date": "2026-02-25",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+        "retrieved_at": "2026-12-09T20:14:48.598Z"
       }
     ],
-    "provider": "massive",
-    "retrieved_at": "2026-11-09T22:05:00.686157+00:00",
-    "served_at": "2026-11-09T22:19:35.609478+00:00",
+    "provider": "sec",
+    "retrieved_at": "2026-12-09T20:14:48.598Z",
+    "served_at": "2026-12-09T20:14:48.598Z",
     "cache": {
-      "state": "hit",
-      "age_seconds": 874.923289
+      "state": "snapshot",
+      "age_seconds": null
     },
-    "valuation_ready": false,
-    "live_trading": false,
     "limitations": [
-      "US equity previous completed session; split-adjusted. Latest expected session is not independently certified. USD/share applies to the US-listed security, not underlying local shares."
-    ],
-    "truncated": false,
-    "range_completeness": "not_verified"
+      "Registrant and common-stock listing from the annual filing cover page, as filed."
+    ]
+  },
+  "quote": {
+    "contract_version": "1.0.0",
+    "operation": "quote",
+    "status": "unavailable",
+    "reason": "SEC EDGAR does not provide a daily market-close feed.",
+    "rows": [],
+    "provider": null,
+    "retrieved_at": null,
+    "served_at": "2026-12-09T20:14:48.598Z",
+    "cache": {
+      "state": "unavailable",
+      "age_seconds": null
+    },
+    "limitations": []
   },
   "financials-income": {
     "contract_version": "1.0.0",

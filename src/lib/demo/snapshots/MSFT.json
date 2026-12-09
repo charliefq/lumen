@@ -6,108 +6,43 @@
     "reason": null,
     "rows": [
       {
-        "security_id": "BBG001S5TD05",
-        "entity_id": "0000789019",
-        "exchange": "XNAS",
-        "currency": "USD",
-        "unit": null,
-        "ads_ratio": null,
-        "period_end": null,
-        "fiscal_year": null,
-        "basis": "unknown",
-        "observed_at": null,
-        "published_at": null,
-        "retrieved_at": "2026-11-09T22:19:36.180497+00:00",
-        "source_url": "https://api.massive.com/v3/reference/tickers/MSFT",
-        "share_basis": null,
-        "session": null,
-        "entitlement": "unverified",
         "ticker": "MSFT",
-        "name": "Microsoft Corp",
-        "security_id_scheme": "share_class_figi",
+        "name": "Microsoft Corporation",
+        "entity_id": "0000789019",
         "entity_id_scheme": "sec_cik",
-        "security_type": "CS",
-        "active": true,
-        "market": "stocks",
-        "locale": "us",
-        "reference_updated_at": null,
-        "valuation_ready": false,
-        "company_profile": {
-          "description": "Microsoft sells productivity, security, business, and developer software alongside Azure cloud infrastructure and platform services. Commercial customers pay through subscriptions, software licenses, and usage charges. Consumer businesses include Windows, Xbox, and advertising. Beginning in fiscal 2027, Microsoft reports two segments: agents and infra, containing its commercial software and cloud businesses, and devices and consumer.",
-          "industry": "SERVICES-PREPACKAGED SOFTWARE",
-          "homepage_url": "https://www.microsoft.com",
-          "employees": 223000,
-          "reference_date_basis": "latest_provider_reference_not_point_in_time"
-        }
+        "exchange": "Nasdaq",
+        "form": "10-K",
+        "accession": "0001193125-26-323660",
+        "filing_date": "2026-07-29",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+        "retrieved_at": "2026-12-09T20:14:48.598Z"
       }
     ],
-    "provider": "massive",
-    "retrieved_at": "2026-11-09T22:19:36.180584+00:00",
-    "served_at": "2026-11-09T22:19:36.194682+00:00",
+    "provider": "sec",
+    "retrieved_at": "2026-12-09T20:14:48.598Z",
+    "served_at": "2026-12-09T20:14:48.598Z",
     "cache": {
-      "state": "miss",
-      "age_seconds": 0.014064
+      "state": "snapshot",
+      "age_seconds": null
     },
-    "valuation_ready": false,
-    "live_trading": false,
     "limitations": [
-      "Latest provider listing metadata, not a point-in-time identity history, complete global master or listing-status certification.",
-      "Listing currency/security type does not establish ADS ratio or financial-statement currency. Provider reference update is not publication/retrieval time."
-    ],
-    "truncated": false,
-    "range_completeness": "not_verified"
+      "Registrant and common-stock listing from the annual filing cover page, as filed."
+    ]
   },
   "quote": {
     "contract_version": "1.0.0",
     "operation": "quote",
-    "status": "available",
-    "reason": null,
-    "rows": [
-      {
-        "security_id": "US:MSFT",
-        "entity_id": "N/A",
-        "exchange": null,
-        "currency": "USD",
-        "unit": "USD/share",
-        "ads_ratio": null,
-        "period_end": "2026-11-06",
-        "fiscal_year": null,
-        "basis": "split_adjusted",
-        "observed_at": null,
-        "published_at": null,
-        "retrieved_at": "2026-11-09T22:23:28.236174+00:00",
-        "source_url": "https://api.massive.com/v2/aggs/ticker/MSFT/prev",
-        "share_basis": null,
-        "session": "completed_session",
-        "entitlement": "unverified",
-        "ticker": "MSFT",
-        "metric": "close",
-        "value": 530.61,
-        "market_date": "2026-11-06",
-        "provider_timestamp": "2026-11-06T16:00:00-05:00",
-        "price_status": "confirmed_close",
-        "adjusted": true,
-        "freshness": "latest_expected_session_not_independently_certified",
-        "period_type": "daily",
-        "timestamp_basis": "bar_start",
-        "adjustment": "split_adjusted",
-        "valuation_ready": false
-      }
-    ],
-    "provider": "massive",
-    "retrieved_at": "2026-11-09T22:23:28.236181+00:00",
-    "served_at": "2026-11-09T22:23:33.781476+00:00",
+    "status": "unavailable",
+    "reason": "SEC EDGAR does not provide a daily market-close feed.",
+    "rows": [],
+    "provider": null,
+    "retrieved_at": null,
+    "served_at": "2026-12-09T20:14:48.598Z",
     "cache": {
-      "state": "hit",
-      "age_seconds": 5.545279
+      "state": "unavailable",
+      "age_seconds": null
     },
-    "valuation_ready": false,
-    "live_trading": false,
-    "limitations": [
-      "US equity previous completed session; split-adjusted. Latest expected session is not independently certified. USD/share applies to the US-listed security, not underlying local shares."
-    ],
-    "truncated": false,
-    "range_completeness": "not_verified"
+    "limitations": []
   },
   "financials-income": {
     "contract_version": "1.0.0",

@@ -146,11 +146,7 @@ async function getCompanyFacts({ url, ticker, userAgent }) {
     redirect: "error",
     signal: AbortSignal.timeout(30000),
   });
-  if (!response.ok) {
-    const headers = Object.fromEntries([...response.headers].map(([name, value]) =>
-      [name, /cookie|authorization|token/i.test(name) ? "[redacted]" : value]));
-    throw new Error(`${ticker} SEC Company Facts HTTP ${response.status}. Headers: ${JSON.stringify(headers)}`);
-  }
+  if (!response.ok) throw new Error(`${ticker} SEC Company Facts HTTP ${response.status}.`);
   const raw = await response.text();
   return { raw, fetchedAt: new Date().toISOString() };
 }
@@ -167,7 +163,12 @@ export async function refreshSecFinancials(loadFacts = getCompanyFacts) {
     if (outputs.length) await wait(200);
     const url = `https://data.sec.gov/api/xbrl/companyfacts/CIK${String(cik).padStart(10, "0")}.json`;
     const { raw, fetchedAt } = await loadFacts({ url, ticker, userAgent });
-    const payload = JSON.parse(raw);
+    let payload;
+    try {
+      payload = JSON.parse(raw);
+    } catch {
+      throw new Error(`${ticker} SEC Company Facts returned invalid JSON.`);
+    }
     const facts = payload.facts?.["us-gaap"];
     if (payload.cik !== cik || !facts) throw new Error(`Unexpected SEC payload for ${ticker}`);
     const periods = annualPeriods(facts);
@@ -199,6 +200,7 @@ export async function refreshSecFinancials(loadFacts = getCompanyFacts) {
     captures[ticker] = { url, fetchedAt, sha256: sha256(raw) };
   }
 
+  manifest.frozenAt = new Date().toISOString();
   manifest.financials = { source: "SEC EDGAR Company Facts", access: contactProvenance, captures };
   // Finish all fetches and validation before touching any committed snapshot.
   for (const { target, result } of outputs) await writeFile(target, result);

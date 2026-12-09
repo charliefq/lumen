@@ -6,108 +6,43 @@
     "reason": null,
     "rows": [
       {
-        "security_id": "BBG001SDLP09",
-        "entity_id": "0001108524",
-        "exchange": "XNYS",
-        "currency": "USD",
-        "unit": null,
-        "ads_ratio": null,
-        "period_end": null,
-        "fiscal_year": null,
-        "basis": "unknown",
-        "observed_at": null,
-        "published_at": null,
-        "retrieved_at": "2026-11-09T22:19:19.689719+00:00",
-        "source_url": "https://api.massive.com/v3/reference/tickers/CRM",
-        "share_basis": null,
-        "session": null,
-        "entitlement": "unverified",
         "ticker": "CRM",
         "name": "Salesforce, Inc.",
-        "security_id_scheme": "share_class_figi",
+        "entity_id": "0001108524",
         "entity_id_scheme": "sec_cik",
-        "security_type": "CS",
-        "active": true,
-        "market": "stocks",
-        "locale": "us",
-        "reference_updated_at": null,
-        "valuation_ready": false,
-        "company_profile": {
-          "description": "Salesforce provides enterprise cloud computing solutions. The company offers customer relationship management technology that brings companies and customers together. Its Customer 360 platform helps the group deliver a single source of truth, connecting customer data across systems, apps, and devices to help companies sell, service, market, and conduct commerce. It also offers Service Cloud for customer support, Marketing Cloud for digital marketing campaigns, Commerce Cloud as an e-commerce engine, the Salesforce Platform, which allows enterprises to build applications, and other solutions, such as MuleSoft for data integration.",
-          "industry": "SERVICES-PREPACKAGED SOFTWARE",
-          "homepage_url": "https://www.salesforce.com",
-          "employees": 83334,
-          "reference_date_basis": "latest_provider_reference_not_point_in_time"
-        }
+        "exchange": "New York Stock Exchange",
+        "form": "10-K",
+        "accession": "0001108524-26-000060",
+        "filing_date": "2026-03-02",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/crm-20260131.htm",
+        "retrieved_at": "2026-12-09T20:14:48.598Z"
       }
     ],
-    "provider": "massive",
-    "retrieved_at": "2026-11-09T22:19:19.689824+00:00",
-    "served_at": "2026-11-09T22:19:36.531506+00:00",
+    "provider": "sec",
+    "retrieved_at": "2026-12-09T20:14:48.598Z",
+    "served_at": "2026-12-09T20:14:48.598Z",
     "cache": {
-      "state": "hit",
-      "age_seconds": 16.841667
+      "state": "snapshot",
+      "age_seconds": null
     },
-    "valuation_ready": false,
-    "live_trading": false,
     "limitations": [
-      "Latest provider listing metadata, not a point-in-time identity history, complete global master or listing-status certification.",
-      "Listing currency/security type does not establish ADS ratio or financial-statement currency. Provider reference update is not publication/retrieval time."
-    ],
-    "truncated": false,
-    "range_completeness": "not_verified"
+      "Registrant and common-stock listing from the annual filing cover page, as filed."
+    ]
   },
   "quote": {
     "contract_version": "1.0.0",
     "operation": "quote",
-    "status": "available",
-    "reason": null,
-    "rows": [
-      {
-        "security_id": "US:CRM",
-        "entity_id": "N/A",
-        "exchange": null,
-        "currency": "USD",
-        "unit": "USD/share",
-        "ads_ratio": null,
-        "period_end": "2026-11-06",
-        "fiscal_year": null,
-        "basis": "split_adjusted",
-        "observed_at": null,
-        "published_at": null,
-        "retrieved_at": "2026-11-09T22:24:55.362457+00:00",
-        "source_url": "https://api.massive.com/v2/aggs/ticker/CRM/prev",
-        "share_basis": null,
-        "session": "completed_session",
-        "entitlement": "unverified",
-        "ticker": "CRM",
-        "metric": "close",
-        "value": 213.65,
-        "market_date": "2026-11-06",
-        "provider_timestamp": "2026-11-06T16:00:00-05:00",
-        "price_status": "confirmed_close",
-        "adjusted": true,
-        "freshness": "latest_expected_session_not_independently_certified",
-        "period_type": "daily",
-        "timestamp_basis": "bar_start",
-        "adjustment": "split_adjusted",
-        "valuation_ready": false
-      }
-    ],
-    "provider": "massive",
-    "retrieved_at": "2026-11-09T22:24:55.362471+00:00",
-    "served_at": "2026-11-09T22:24:55.382986+00:00",
+    "status": "unavailable",
+    "reason": "SEC EDGAR does not provide a daily market-close feed.",
+    "rows": [],
+    "provider": null,
+    "retrieved_at": null,
+    "served_at": "2026-12-09T20:14:48.598Z",
     "cache": {
-      "state": "miss",
-      "age_seconds": 0.020474
+      "state": "unavailable",
+      "age_seconds": null
     },
-    "valuation_ready": false,
-    "live_trading": false,
-    "limitations": [
-      "US equity previous completed session; split-adjusted. Latest expected session is not independently certified. USD/share applies to the US-listed security, not underlying local shares."
-    ],
-    "truncated": false,
-    "range_completeness": "not_verified"
+    "limitations": []
   },
   "financials-income": {
     "contract_version": "1.0.0",

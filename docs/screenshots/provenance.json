@@ -23,5 +23,51 @@
       "bytes": 133716,
       "sha256": "9e52c7361b8374b40f396fa57bf7f732690a0d860d8407fac967f476b874c4b9"
     }
-  ]
+  ],
+  "demo": {
+    "scope": "Signed-out offline demo served by a local production build. Screens show the Microsoft snapshot.",
+    "browser": "Chromium 158.0.8127.18",
+    "snapshotSha256": "3b313775bc6ad8936b12e045dc457dafde891a4c32cba812fff429a834a5c065",
+    "captures": [
+      {
+        "file": "demo-msft-sec-desktop-2026-12-09.png",
+        "url": "http://127.0.0.1:43261/demo",
+        "capturedOn": "2026-12-09",
+        "symbol": "MSFT",
+        "view": "Company",
+        "viewportCssPixels": {
+          "width": 1280,
+          "height": 960
+        },
+        "bytes": 104578,
+        "sha256": "7225ec7956af3c0ecbf007a83abd9ff0fac7f156799e8d95347b17837d8b5a52"
+      },
+      {
+        "file": "demo-msft-sec-mobile-2026-12-09.png",
+        "url": "http://127.0.0.1:43261/demo",
+        "capturedOn": "2026-12-09",
+        "symbol": "MSFT",
+        "view": "Company",
+        "viewportCssPixels": {
+          "width": 390,
+          "height": 844
+        },
+        "bytes": 59284,
+        "sha256": "72ce52516006e7f25b2e3b006bf5e1f6cea8e6f038a7ae56c29911305d2eafb2"
+      },
+      {
+        "file": "demo-msft-sec-mobile-details-2026-12-09.png",
+        "url": "http://127.0.0.1:43261/demo",
+        "capturedOn": "2026-12-09",
+        "symbol": "MSFT",
+        "view": "Company, scrolled to annual financials and valuation",
+        "viewportCssPixels": {
+          "width": 390,
+          "height": 844
+        },
+        "bytes": 69427,
+        "sha256": "193712128c0eb267496bc39f574cab41f21ff1204843258cd2a0fb0cb2a8002b"
+      }
+    ]
+  }
 }

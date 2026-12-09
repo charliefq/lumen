@@ -16,7 +16,7 @@ export type Quote = {
   change: number | null;
   changePct: number | null;
   currency: string;
-  source: QuoteSource;
+  source: QuoteSource | null;
   delayed: boolean;
   freshness?: QuoteFreshness;
   asOf: string | null;
