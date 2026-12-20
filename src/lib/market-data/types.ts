@@ -1,7 +1,7 @@
 import type { DataEnvelope } from "@/lib/demo/types";
 import type { EnvelopeProvenance, RowProvenance } from "@/lib/shared-data/metadata";
 
-export type QuoteSource = "charlie-data" | "desk" | "yahoo" | "stooq" | "alphavantage" | "nasdaq" | "cache" | "polygon" | "alpaca";
+export type QuoteSource = "charlie-data";
 export type QuoteFreshness = "live" | "delayed";
 
 export type Quote = {

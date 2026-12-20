@@ -1,21 +1,51 @@
-name: No valuation engine
+name: Public repo guard
 
-on: [push, pull_request]
+# Runs once per pull request update and once per push to main.
+# Branch pushes are covered by their pull request, so they do not start a second run.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
 
+concurrency:
+  group: public-repo-guard-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 jobs:
   no-valuation-engine:
+    name: no-valuation-engine
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
-      - name: Reject tracked valuation engine paths
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Reject valuation engine paths, environment files and agent checkpoints
         shell: bash
         run: |
-          blocked="$(git ls-files -- ':(glob)src/lib/valuation/**' ':(glob)src/lib/engines/**')"
+          set -euo pipefail
+          blocked="$(git ls-files -- \
+            ':(glob)src/lib/valuation/**' ':(glob)src/lib/engines/**' \
+            ':(glob)**/.env*' ':(exclude,glob)**/.env.example' ':(glob)**/RESUME.md')"
           if [[ -n "$blocked" ]]; then
             printf 'Blocked tracked paths:\n%s\n' "$blocked" >&2
             exit 1
           fi
-          printf 'No tracked valuation engine paths.\n'
+          printf 'No blocked tracked paths.\n'
+      - name: Pinned secret scan of every commit on this ref
+        shell: bash
+        run: |
+          set -euo pipefail
+          scanner="$RUNNER_TEMP/gitleaks"
+          mkdir -p "$scanner"
+          curl --fail --silent --show-error --location --max-time 60 \
+            https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz \
+            --output "$scanner/archive.tar.gz"
+          printf '%s  %s\n' 551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb "$scanner/archive.tar.gz" | sha256sum --check --status
+          tar -xzf "$scanner/archive.tar.gz" -C "$scanner" gitleaks
+          "$scanner/gitleaks" git . --redact --no-banner --exit-code 1
