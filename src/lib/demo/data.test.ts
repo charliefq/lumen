@@ -24,9 +24,14 @@ describe("public company research snapshot", () => {
     ["RIVN", "Rivian Automotive, Inc."],
   ] as const)("uses SEC identity and explicitly withholds the market close for %s", async (symbol, name) => {
     const raw = readFileSync(new URL(`./snapshots/${symbol}.json`, import.meta.url), "utf8");
-    expect(raw).not.toMatch(/massive|polygon|simfin/i);
     const capture = manifest.identity.captures[symbol];
-    const { identity, quote } = JSON.parse(raw);
+    const envelopes = JSON.parse(raw) as Record<string, { provider: string | null; rows: { source_url?: unknown }[] }>;
+    // Allowlist: every bundled section is SEC-sourced or explicitly empty, and every row links to sec.gov.
+    for (const envelope of Object.values(envelopes)) {
+      expect([null, "sec"]).toContain(envelope.provider);
+      for (const row of envelope.rows) expect(new URL(String(row.source_url)).hostname).toBe("www.sec.gov");
+    }
+    const { identity, quote } = envelopes;
     expect(identity.rows).toHaveLength(1);
     expect(identity.rows[0]).toMatchObject({
       ticker: symbol,
